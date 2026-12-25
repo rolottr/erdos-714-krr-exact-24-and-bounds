@@ -1,0 +1,23 @@
+{
+  "problem": 714,
+  "two_regular_partitions_checked_r4_12": 696,
+  "ex_18_K7_7_baseline": 132,
+  "ex_22_K9_9_baseline": 207,
+  "ex_24_K10_10": 251,
+  "ex_26_K11_11_lb": 298,
+  "ex_26_K11_11_ub": 299,
+  "ex_28_K12_12_lb": 350,
+  "ex_28_K12_12_ub": 351,
+  "ex_30_K13_13_lb": 406,
+  "ex_30_K13_13_ub": 407,
+  "ex_32_K14_14_lb": 465,
+  "ex_32_K14_14_ub": 466,
+  "ex_23_K9_9_lb": 225,
+  "ex_23_K9_9_ub": 226,
+  "ex_25_K10_10_lb": 271,
+  "ex_25_K10_10_ub": 272,
+  "ex_19_K4_4_lb": 106,
+  "ex_19_K4_4_ub": 108,
+  "ex_19_K4_4_prior_lb": 105,
+  "script_sha256": "264e6e1a4f00ac62239262dadcfda0718ed07dc5ea14b021f6d98b1dacdedf58"
+}

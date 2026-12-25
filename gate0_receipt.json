@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "mem_limit": "2G",
+  "script": "verify.py",
+  "script_sha256": "264e6e1a4f00ac62239262dadcfda0718ed07dc5ea14b021f6d98b1dacdedf58",
+  "status": "pass",
+  "stdout_bytes": 490,
+  "stdout_sha256": "cbf663a05642c1cddf8c127c703d15aca733b176c6e84eceb774c5b471248f76",
+  "stdout_tail": "ERDOS #714 VERIFICATION: PASS\n  Delta(H)<=2 2-regular partitions checked (r=4..12): 696\n  Baselines matched: ex(18;K_7,7)=132, ex(22;K_9,9)=207\n  Exact new value: ex(24;K_10,10) = 251 (2 witnesses verified)\n  Six 1-edge brackets verified: ex(26;K_11,11) in {298,299}, ex(28;K_12,12) in {350,351},\n    ex(30;K_13,13) in {406,407}, ex(32;K_14,14) in {465,466},\n    ex(23;K_9,9) in {225,226}, ex(25;K_10,10) in {271,272}\n  Improved K_4,4 bound: 106 <= ex(19;K_4,4) <= 108 (beats prior LB 105)\n",
+  "stdout_truncated": false,
+  "timeout_seconds": 10.0,
+  "wall_seconds": 0.268
+}
